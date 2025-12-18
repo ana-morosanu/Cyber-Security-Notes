@@ -25,7 +25,7 @@ This section covers the configuration, maintenance, and hardening of the environ
 ### 3. Logic, Automation & Secure Engineering
 Here I document the transition from manual tasks to secure, automated systems.
 * **Programming & Code:** Secure coding practices in Python, Java, and Ruby.
-* **Database Logic:** Designing and securing MySQL and MSSQL platforms against injection and unauthorized access.
+* **Database Logic:** Designing and securing MySQL and MSSQL platforms against injection and unauthorised access.
 * **Workflows & Git:** Advanced Git version control, cryptographically signed commits, secret scanning, and CI/CD security pipeline design.
 * **System Design:** High-level software engineering principles and project management for technical builds.
 
@@ -41,7 +41,7 @@ Focusing on the high-level strategy for recovery, encryption, and emerging techn
 * **Cryptography:** Encryption technologies, modular arithmetic, and quantum-resistant cryptographic theory.
 * **Future Tech:** Machine Learning/AI applications in traffic analysis and hybrid cloud/on-premises security strategies.
 
-## 📐 Mathematical Foundations
+## Mathematical Foundations
 This journal captures the rigorous logic required for high-level engineering.
 * **Discrete Mathematics:** Logic gates, Boolean algebra, set theory, and graph theory applications.
 * **Complexity:** Algorithm analysis (Big O) and efficiency audits for automated tooling.
