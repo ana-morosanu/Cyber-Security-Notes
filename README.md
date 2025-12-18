@@ -3,7 +3,9 @@
 ## Intent
 This repository serves as a centralised knowledge base for my technical research, mathematical analysis as well as architectural theory. It functions as the "Source of Truth" for my engineering logic, documenting the theoretical foundations that drive my standalone project implementations.
 
+
 > **Work-in-Progress:** This repository is a live document of my active training. If certain sections or directories appear sparse, it is because I am currently progressing through the curriculum. 
+
 
 ## Domain Architecture
 I maintain active documentation across these five core technical domains:
